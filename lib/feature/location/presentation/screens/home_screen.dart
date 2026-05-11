@@ -1,11 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-import '../../../core/constants/app_colors.dart';
+import '../../../../core/constants/app_colors.dart';
 import '../providers/location_provider.dart';
 import '../widgets/custom_map.dart';
 import '../widgets/error_view.dart';
 import '../widgets/loading_view.dart';
+
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});

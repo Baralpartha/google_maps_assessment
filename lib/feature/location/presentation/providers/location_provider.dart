@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:latlong2/latlong.dart';
 
-import '../../../domain/repositories/location_repository.dart';
+import '../../../../domain/repositories/location_repository.dart';
+
 
 
 class LocationProvider extends ChangeNotifier {

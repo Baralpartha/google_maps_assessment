@@ -3,8 +3,8 @@ import 'package:provider/provider.dart';
 
 import 'data/repositories/location_repository_impl.dart';
 import 'data/services/location_service.dart';
-import 'feature/location/presentation/home_screen.dart';
-import 'feature/location/providers/location_provider.dart';
+import 'feature/location/presentation/providers/location_provider.dart';
+import 'feature/location/presentation/screens/home_screen.dart';
 
 void main() {
   runApp(const MyApp());
